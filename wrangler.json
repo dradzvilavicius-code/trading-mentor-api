@@ -1,0 +1,16 @@
+{
+	"compatibility_date": "2025-10-08",
+	"main": "src/index.ts",
+	"name": "trading-mentor-api",
+	"upload_source_maps": true,
+	"d1_databases": [
+		{
+			"binding": "DB",
+			"database_id": "56b2715e-bcd7-4a56-980c-7406f1596872",
+			"database_name": "d1-trading-mentor-api"
+		}
+	],
+	"observability": {
+		"enabled": true
+	}
+}
